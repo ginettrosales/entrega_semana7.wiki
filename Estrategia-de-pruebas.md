@@ -1,9 +1,9 @@
 # Pruebas E2E con generación de datos
 Para la generación de pruebas se usaron las siguientes estrategias:
 
-Pool de datos a-priori
-Pool de datos (pseudo) aleatorio dinámico.
-escenario aleatorio (faker).
+Pool de datos a-priori<br>
+Pool de datos (pseudo) aleatorio dinámico.<br>
+escenario aleatorio (faker).<br>
 
 Escenario aleatorio.
 Para esto se tuvieron en cuenta parte de los escenarios construidos con kraken y cypress.
