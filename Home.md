@@ -1,4 +1,4 @@
-# entrega_semana7
+# Entrega_semana7
  
 Este repositorio contiene los artefactos construídos para las pruebas e2e con generacion de datos pool de datos prio, pseudo aleatorios y aleatorio, para la consecución de los objetivos definidos en la estrategia de pruebas sobre las versiones v3.42.5 de la interfaz de usuario de administración de Ghost.
 
@@ -17,3 +17,8 @@ Contenido
 El documento con la definición de la estrategia de pruebas se encuentra disponible en el siguiente enlace:
 
 * [Documento estrategia de pruebas](Documento-estrategia-de-pruebas) 
+
+# Pruebas E2E con generación de datos
+
+Para la generación de pruebas se usaron las siguientes estrategias:
+* [Estrategia de pruebas](Estrategia-de-pruebas)
