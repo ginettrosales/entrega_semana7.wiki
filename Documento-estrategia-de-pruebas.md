@@ -20,3 +20,13 @@ Los escenarios seleccionados para las pruebas con Cypress pertenecen a las funci
 | 008 |Datos General settings|E08-A-Priori Modificar datos generales Descripción facebook|A-Priori|
 | 009 |Datos General settings|E09-A-Priori Modificar datos generales Titulo twitter|A-Priori|
 | 010 |Datos General settings|E010-A-Priori Modificar datos generales Descripción twitter|A-Priori|
+| 011 |Datos del usuario|E01-Pseudo  Modificar locación del perfil|Pseudo |
+| 012 |Datos del usuario|E02-Pseudo  Modificar  website del perfil|Pseudo |
+| 013 |Datos del usuario|E03-Pseudo  Modificar  user-facebook  del perfil|Pseudo |
+| 014 |Datos del usuario|E04-Pseudo  Modificar user-twitter  del perfil|Pseudo |
+| 015 |Datos del usuario|E05-Pseudo  Invitar a un usuario|Pseudo |
+| 016 |Datos General settings|E06-Pseudo  Modificar datos generales metadatos|Pseudo |
+| 017 |Datos General settings|E07-Pseudo  Modificar datos generales Titulo facebook|Pseudo |
+| 018 |Datos General settings|E08-Pseudo  Modificar datos generales Descripción facebook|Pseudo |
+| 019 |Datos General settings|E09-Pseudo  Modificar datos generales Titulo twitter|Pseudo |
+| 020 |Datos General settings|E010-Pseudo  Modificar datos generales Descripción twitter|Pseudo |
