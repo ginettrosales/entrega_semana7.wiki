@@ -16,4 +16,4 @@ Contenido
 
 El documento con la definición de la estrategia de pruebas se encuentra disponible en el siguiente enlace:
 
-* [Documento estrategia de pruebas](../../wiki/Documento-estrategia-de-pruebas) 
+* [Documento estrategia de pruebas](Documento-estrategia-de-pruebas) 
