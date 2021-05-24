@@ -30,3 +30,13 @@ Los escenarios seleccionados para las pruebas con Cypress pertenecen a las funci
 | 018 |Datos General settings|E08-Pseudo  Modificar datos generales Descripción facebook|Pseudo |
 | 019 |Datos General settings|E09-Pseudo  Modificar datos generales Titulo twitter|Pseudo |
 | 020 |Datos General settings|E010-Pseudo  Modificar datos generales Descripción twitter|Pseudo |
+| 021 |Datos del usuario|E01-Faker Modificar locación del perfil|Faker |
+| 022 |Datos del usuario|E02-Faker Modificar  website del perfil|Faker |
+| 023 |Datos del usuario|E03-Faker Modificar  user-facebook  del perfil|Faker |
+| 024 |Datos del usuario|E04-Faker Modificar user-twitter  del perfil|Faker |
+| 025 |Datos del usuario|E05-Faker Invitar a un usuario|Faker |
+| 026 |Datos General settings|E06-Faker Modificar datos generales metadatos|Faker |
+| 027 |Datos General settings|E07-Faker Modificar datos generales Titulo facebook|Faker |
+| 028 |Datos General settings|E08-Faker Modificar datos generales Descripción facebook|Faker |
+| 029 |Datos General settings|E09-Faker Modificar datos generales Titulo twitter|Faker |
+| 030 |Datos General settings|E010-Faker Modificar datos generales Descripción twitter|Faker |
