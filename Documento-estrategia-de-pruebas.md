@@ -86,6 +86,20 @@ Los escenarios seleccionados para las pruebas con Cypress pertenecen a las funci
 | 074 | Gestion de Posts |  E26-Agregar metatitle = 70 caracteres | A-Priori |
 | 075 | Gestion de Posts |  E14-Agregar tag nueva < 191 caracteres | Pseudo    |
 | 076 | Gestion de Posts | E22-Agregar excerpt < 300 caracteres |     Pseudo   |
+| 077 | Gestion de Posts | E03-Crear nuevo post y agregar titulo con caracteres especiales|  Faker         |
+| 078 | Gestion de Posts | E04-Crear nuevo post y agregar titulo solo con numeros |       Faker  |
+| 079 | Gestion de Posts | E10-Editar titulo < 255 caracteres y publicar |       Faker  |
+| 080 | Gestion de Posts | E11-Editar titulo y validar slug de Post |       Faker  |
+| 081 | Gestion de Posts | E12-Validar slug de Post |       Faker  |
+| 082 | Gestion de Posts | E16-Agregar tag solo numeros |       Faker  |
+| 083 | Gestion de Posts | E17-Agregar tag con caracteres especiales |       Faker  |
+| 084 | Gestion de Posts | E23-Agregar excerpt solo numeros |       Faker  |
+| 085 | Gestion de Posts | E24-Agregar excerpt con caracteres especiales |       Faker  |
+| 086 | Gestion de Posts | E27-Agregar metatitle < 70 caracteres|       Faker  |
+| 087 | Gestion de Posts | E28-Agregar metatitle solo numeros |       Faker  |
+| 088 | Gestion de Posts | E29-Agregar metatitle con caracteres especiales |       Faker  |
+| 089 | Gestion de Posts | E02-Crear nuevo post y agregar titulo vacio |       |
+| 090 | Login | E01-Ingresar credenciales incorrectas |       Faker  |
 |077|Pages|E01 - Crear nuevo page con titulo valido| a-priori |
 |078|Pages|E02 - Crear nuevo page con unicamente espacios| a-priori |
 |079|Pages|E03 - Crear nuevo page con numeros en el titulo| a-priori |
