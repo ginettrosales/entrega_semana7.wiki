@@ -40,3 +40,33 @@ Los escenarios seleccionados para las pruebas con Cypress pertenecen a las funci
 | 028 |Datos General settings|E08-Faker Modificar datos generales Descripción facebook|Faker |
 | 029 |Datos General settings|E09-Faker Modificar datos generales Titulo twitter|Faker |
 | 030 |Datos General settings|E010-Faker Modificar datos generales Descripción twitter|Faker |
+| 031 |Editar Tag|E01-Editar tag con descripcion con mas caracteres 501|Faker |
+| 032 |Editar Tag|E02-Editar tag con descripcion con igual caracteres 501|Faker |
+| 033 |Editar Tag|E03-Editar tag con descripcion con menos caracteres 501|Faker |
+| 034 |Editar Tag|E04-Editar tag con nombre con mas caracteres 192|Faker |
+| 035 |Editar Tag|E05-Editar tag con nombre con igual caracteres 191|Faker |
+| 036 |Editar Tag|E06-Editar tag con nombre con menos caracteres 190|Faker |
+| 037 |Editar Tag|E07-Editar tag con nombre sin caracteres 0|Faker |
+| 038 |Editar Tag|E08-Editar tag con slug con mas caracteres 192|Faker |
+| 039 |Editar Tag|E09-Editar tag con slug con igual caracteres 191|Faker |
+| 040 |Editar Tag|E10-Editar tag con slug con menos caracteres 190|Faker |
+| 041 |Editar Tag|E11-Editar tag con color con menos caracteres 6|Pseudo|
+| 042 |Editar Tag|E12-Editar tag con color con 0 caracteres|Pseudo|
+| 043 |Editar Tag|E13-Editar tag con color con caracteres invalidos|Pseudo|
+| 044 |Editar Tag|E14-Editar tag con color con caracteres correctos|Pseudo|
+| 045 |Editar Tag|E15-Editar tag con color con color no existente|Pseudo|
+| 046 |Editar Tag Interno|E16-Editar tag interno con color con menos caracteres 6|Pseudo|
+| 047 |Editar Tag Interno|E17-Editar tag interno con color con 0 caracteres|Pseudo|
+| 048 |Editar Tag Interno|E18-Editar tag interno con color con caracteres invalidos|Pseudo|
+| 049 |Editar Tag Interno|E19-Editar tag interno con color con caracteres correctos|Pseudo|
+| 050 |Editar Tag Interno|E20-Editar tag interno con color con color no existente|Pseudo|
+| 051 |Editar Tag Interno|E21-Editar tag interno con descripcion con mas caracteres 501|A-Priori|
+| 052 |Editar Tag Interno|E22-Editar tag interno con descripcion con igual caracteres 501|A-Priori|
+| 053 |Editar Tag Interno|E23-Editar tag interno con descripcion con menos caracteres 501|A-Priori|
+| 054 |Editar Tag Interno|E24-Editar tag interno con nombre con mas caracteres 192|A-Priori|
+| 055 |Editar Tag Interno|E25-Editar tag interno con nombre con igual caracteres 191|A-Priori|
+| 056 |Editar Tag Interno|E26-Editar tag interno con nombre con menos caracteres 190|A-Priori|
+| 057 |Editar Tag Interno|E27-Editar tag interno con nombre sin caracteres 0|A-Priori|
+| 058 |Editar Tag Interno|E28-Editar tag interno con slug con mas caracteres 192|A-Priori|
+| 059 |Editar Tag Interno|E29-Editar tag interno con slug con igual caracteres 191|A-Priori|
+| 060 |Editar Tag Interno|E30-Editar tag interno con slug con menos caracteres 190|A-Priori|
