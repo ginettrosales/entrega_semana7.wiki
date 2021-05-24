@@ -70,3 +70,19 @@ Los escenarios seleccionados para las pruebas con Cypress pertenecen a las funci
 | 058 |Editar Tag Interno|E28-Editar tag interno con slug con mas caracteres 192|A-Priori|
 | 059 |Editar Tag Interno|E29-Editar tag interno con slug con igual caracteres 191|A-Priori|
 | 060 |Editar Tag Interno|E30-Editar tag interno con slug con menos caracteres 190|A-Priori|
+| 061 | Gestion de Posts | E01-Crear nuevo post y agregar titulo valido | A-Priori |
+| 062 | Gestion de Posts | E05-Crear nuevo post y agregar titulo que ya existe | A-Priori |
+| 063 | Gestion de Posts | E06-Crear nuevo post y agregar titulo < 255 caracteres | A-Priori |
+| 064 | Gestion de Posts |  E07-Crear nuevo post y agregar titulo = 255 caracteres | A-Priori |
+| 065 | Gestion de Posts | E08-Crear nuevo post y agregar titulo > 255 caracteres | A-Priori |
+| 066 | Gestion de Posts |  E09-Editar titulo > 255 caracteres y publicar | A-Priori |
+| 067 | Gestion de Posts |  E13-Agregar tag nueva > 191 caracteres | A-Priori |
+| 068 | Gestion de Posts | E15-Agregar tag nueva = 191 caracteres | A-Priori |
+| 069 | Gestion de Posts | E18-Agregar tag de prueba | A-Priori |
+| 070 | Gestion de Posts |  E19-Agregar tag que ya existe | A-Priori |
+| 071 | Gestion de Posts |  E20-Agregar excerpt > 300 caracteres | A-Priori |
+| 072 | Gestion de Posts |  E21-Agregar excerpt = 300 caracteres | A-Priori |
+| 073 | Gestion de Posts |  E25-Agregar metatitle > 70 caracteres | A-Priori |
+| 074 | Gestion de Posts |  E26-Agregar metatitle = 70 caracteres | A-Priori |
+| 075 | Gestion de Posts |  E14-Agregar tag nueva < 191 caracteres | Pseudo    |
+| 076 | Gestion de Posts | E22-Agregar excerpt < 300 caracteres |     Pseudo   |
