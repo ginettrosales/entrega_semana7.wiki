@@ -86,3 +86,36 @@ Los escenarios seleccionados para las pruebas con Cypress pertenecen a las funci
 | 074 | Gestion de Posts |  E26-Agregar metatitle = 70 caracteres | A-Priori |
 | 075 | Gestion de Posts |  E14-Agregar tag nueva < 191 caracteres | Pseudo    |
 | 076 | Gestion de Posts | E22-Agregar excerpt < 300 caracteres |     Pseudo   |
+|077|Pages|E01 - Crear nuevo page con titulo valido| a-priori |
+|078|Pages|E02 - Crear nuevo page con unicamente espacios| a-priori |
+|079|Pages|E03 - Crear nuevo page con numeros en el titulo| a-priori |
+|080|Pages|E04 - Crear nuevo page con símbolos| a-priori |
+|081|Pages|E05 - Eliminar page valido existente| a-priori |
+|082|Pages|E06 - Publicar page valido existente| a-priori |
+|083|Pages|E07 - Crear nuevo page sin titulo| a-priori |
+|084|Pages|E08 - Insertar tags con texto| pseudo-aleatorias |
+|085|Pages|E09 - Insertar tags con y sin texto| pseudo-aleatorias |
+|086|Pages|E10 - Insertar tags con alfanuméricos| pseudo-aleatorias |
+|087|Pages|E11 - Insertar tags con numeros positivos| pseudo-aleatorias |
+|088|Pages|E12 - Crear Page con titulo aleatorio| aleatorias (faker) |
+|089|Pages|E13 - Crear Page con una sola letra aleatoria| aleatorias (faker) |
+|090|Pages|E14 - Crear Page con un solo numero aleatorio| aleatorias (faker) |
+|091|Pages|E15 - Crear Page con dos numeros aleatorios| aleatorias (faker) |
+|092|Pages|E16 - Crear Page con una serie aleatoria de numeros| aleatorias (faker) |
+|093|Pages|E17 - Crear Page con direcciones aleatorias| aleatorias (faker) |
+|094|Pages|E18 - Crear Page con titulo largo aleatorio| aleatorias (faker) |
+|095|Pages|E19 - Crear tag con palabra aleatoria| aleatorias (faker) |
+|096|Pages|E20 - Crear tag con letra aleatoria| aleatorias (faker) |
+|097|Pages|E21 - Crear tag con numero aleatorio| aleatorias (faker) |
+|098|Pages|E22 - Crear tag con numeros aleatorios| aleatorias (faker) |
+|099|Pages|E23 - Crear tag con una serie aleatoria de numeros| aleatorias (faker) |
+|100|Pages|E24 - Editar URL con una palabra aleatoria| aleatorias (faker) |
+|101|Pages|E25 - Editar URL con letra aleatoria| aleatorias (faker) |
+|102|Pages|E26 - Editar URL con numero aleatorio| aleatorias (faker) |
+|103|Pages|E27 - Editar URL con numeros aleatorios| aleatorias (faker) |
+|104|Pages|E28 - Editar URL con una serie aleatoria de numeros| aleatorias (faker) |
+|105|Pages|E29 - Editar Excerpt con una palabra aleatoria| aleatorias (faker) |
+|106|Pages|E30 - Editar Excerpt con letra aleatoria| aleatorias (faker) |
+|107|Pages|E31 - Editar Excerpt con numero aleatorio| aleatorias (faker) |
+|108|Pages|E32 - Editar Excerpt con numeros aleatorios| aleatorias (faker) |
+|109|Pages|E33 - Editar Excerpt con una serie aleatoria de numeros| aleatorias (faker) |
